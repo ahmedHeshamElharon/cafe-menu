@@ -1,0 +1,9 @@
+:root {
+  --header-height: 40px;
+}
+* {
+  margin: 0px;
+}
+body {
+  font-family: Inconsolata;
+}
